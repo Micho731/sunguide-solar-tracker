@@ -1,0 +1,275 @@
+{
+  "model": "clear sky, Beirut (33.9 N), solar time; see the docstring of sim/simulate.py",
+  "sensor_sweep": {
+    "full sun (100 klx lit, 10 klx shaded)": [
+      {
+        "r_ohm": 100,
+        "lit": 827,
+        "shaded": 467,
+        "diff_counts": 360,
+        "diff_pct_of_avg": 55.6
+      },
+      {
+        "r_ohm": 220,
+        "lit": 923,
+        "shaded": 664,
+        "diff_counts": 260,
+        "diff_pct_of_avg": 32.7
+      },
+      {
+        "r_ohm": 330,
+        "lit": 954,
+        "shaded": 752,
+        "diff_counts": 203,
+        "diff_pct_of_avg": 23.8
+      },
+      {
+        "r_ohm": 470,
+        "lit": 974,
+        "shaded": 816,
+        "diff_counts": 158,
+        "diff_pct_of_avg": 17.6
+      },
+      {
+        "r_ohm": 680,
+        "lit": 988,
+        "shaded": 870,
+        "diff_counts": 118,
+        "diff_pct_of_avg": 12.7
+      },
+      {
+        "r_ohm": 1000.0,
+        "lit": 999,
+        "shaded": 914,
+        "diff_counts": 85,
+        "diff_pct_of_avg": 8.9
+      },
+      {
+        "r_ohm": 2200.0,
+        "lit": 1012,
+        "shaded": 970,
+        "diff_counts": 42,
+        "diff_pct_of_avg": 4.2
+      },
+      {
+        "r_ohm": 4700.0,
+        "lit": 1018,
+        "shaded": 998,
+        "diff_counts": 20,
+        "diff_pct_of_avg": 2.0
+      },
+      {
+        "r_ohm": 10000.0,
+        "lit": 1021,
+        "shaded": 1011,
+        "diff_counts": 10,
+        "diff_pct_of_avg": 0.9
+      },
+      {
+        "r_ohm": 22000.0,
+        "lit": 1022,
+        "shaded": 1017,
+        "diff_counts": 4,
+        "diff_pct_of_avg": 0.4
+      }
+    ],
+    "bright indoor torch (5 klx lit, 500 lx shaded)": [
+      {
+        "r_ohm": 100,
+        "lit": 348,
+        "shaded": 96,
+        "diff_counts": 253,
+        "diff_pct_of_avg": 113.9
+      },
+      {
+        "r_ohm": 220,
+        "lit": 544,
+        "shaded": 189,
+        "diff_counts": 355,
+        "diff_pct_of_avg": 96.8
+      },
+      {
+        "r_ohm": 330,
+        "lit": 645,
+        "shaded": 260,
+        "diff_counts": 385,
+        "diff_pct_of_avg": 85.2
+      },
+      {
+        "r_ohm": 470,
+        "lit": 725,
+        "shaded": 334,
+        "diff_counts": 391,
+        "diff_pct_of_avg": 73.8
+      },
+      {
+        "r_ohm": 680,
+        "lit": 796,
+        "shaded": 422,
+        "diff_counts": 375,
+        "diff_pct_of_avg": 61.5
+      },
+      {
+        "r_ohm": 1000.0,
+        "lit": 857,
+        "shaded": 519,
+        "diff_counts": 338,
+        "diff_pct_of_avg": 49.1
+      },
+      {
+        "r_ohm": 2200.0,
+        "lit": 940,
+        "shaded": 710,
+        "diff_counts": 230,
+        "diff_pct_of_avg": 27.9
+      },
+      {
+        "r_ohm": 4700.0,
+        "lit": 983,
+        "shaded": 848,
+        "diff_counts": 135,
+        "diff_pct_of_avg": 14.7
+      },
+      {
+        "r_ohm": 10000.0,
+        "lit": 1004,
+        "shaded": 933,
+        "diff_counts": 71,
+        "diff_pct_of_avg": 7.3
+      },
+      {
+        "r_ohm": 22000.0,
+        "lit": 1014,
+        "shaded": 980,
+        "diff_counts": 34,
+        "diff_pct_of_avg": 3.4
+      }
+    ],
+    "dim (500 lx lit, 50 lx shaded)": [
+      {
+        "r_ohm": 100,
+        "lit": 96,
+        "shaded": 21,
+        "diff_counts": 75,
+        "diff_pct_of_avg": 129.0
+      },
+      {
+        "r_ohm": 220,
+        "lit": 189,
+        "shaded": 44,
+        "diff_counts": 145,
+        "diff_pct_of_avg": 124.1
+      },
+      {
+        "r_ohm": 330,
+        "lit": 260,
+        "shaded": 65,
+        "diff_counts": 195,
+        "diff_pct_of_avg": 119.9
+      },
+      {
+        "r_ohm": 470,
+        "lit": 334,
+        "shaded": 90,
+        "diff_counts": 244,
+        "diff_pct_of_avg": 114.9
+      },
+      {
+        "r_ohm": 680,
+        "lit": 422,
+        "shaded": 126,
+        "diff_counts": 296,
+        "diff_pct_of_avg": 108.2
+      },
+      {
+        "r_ohm": 1000.0,
+        "lit": 519,
+        "shaded": 175,
+        "diff_counts": 345,
+        "diff_pct_of_avg": 99.4
+      },
+      {
+        "r_ohm": 2200.0,
+        "lit": 710,
+        "shaded": 319,
+        "diff_counts": 391,
+        "diff_pct_of_avg": 76.1
+      },
+      {
+        "r_ohm": 4700.0,
+        "lit": 848,
+        "shaded": 503,
+        "diff_counts": 345,
+        "diff_pct_of_avg": 51.1
+      },
+      {
+        "r_ohm": 10000.0,
+        "lit": 933,
+        "shaded": 688,
+        "diff_counts": 244,
+        "diff_pct_of_avg": 30.1
+      },
+      {
+        "r_ohm": 22000.0,
+        "lit": 980,
+        "shaded": 838,
+        "diff_counts": 142,
+        "diff_pct_of_avg": 15.6
+      }
+    ]
+  },
+  "days": {
+    "summer": {
+      "pan_final": 180,
+      "tilt_final": 10,
+      "energy_Wh_m2": {
+        "tracker": 8232,
+        "fixed_south_34deg": 5115,
+        "flat": 6087
+      },
+      "servo_moves": 108,
+      "median_error_deg": 5.9,
+      "share_within_5deg": 0.273,
+      "gain_vs_fixed_pct": 60.9
+    },
+    "winter": {
+      "pan_final": 153,
+      "tilt_final": 10,
+      "energy_Wh_m2": {
+        "tracker": 4401,
+        "fixed_south_34deg": 3412,
+        "flat": 1923
+      },
+      "servo_moves": 149,
+      "median_error_deg": 3.4,
+      "share_within_5deg": 0.868,
+      "gain_vs_fixed_pct": 29.0
+    },
+    "summer_10k_divider": {
+      "pan_final": 180,
+      "tilt_final": 10,
+      "energy_Wh_m2": {
+        "tracker": 3353,
+        "fixed_south_34deg": 5115,
+        "flat": 6087
+      },
+      "servo_moves": 72,
+      "median_error_deg": 71.3,
+      "share_within_5deg": 0.0,
+      "gain_vs_fixed_pct": -34.4
+    },
+    "summer_pan_10_120": {
+      "pan_final": 120,
+      "tilt_final": 25,
+      "energy_Wh_m2": {
+        "tracker": 7302,
+        "fixed_south_34deg": 5115,
+        "flat": 6087
+      },
+      "servo_moves": 242,
+      "median_error_deg": 21.3,
+      "share_within_5deg": 0.125,
+      "gain_vs_fixed_pct": 42.8
+    }
+  }
+}

@@ -12,8 +12,8 @@ A small solar panel that turns to face the brightest light, on two axes. Four li
 
 | | |
 | --- | --- |
-| <img src="media/sunguide_build.jpg" alt="The build: panel on the pan-tilt mount, 3D-printed enclosure with power switch, breadboard with the sensor wiring"> | <img src="media/wiring_tinkercad.jpg" alt="Wiring in Tinkercad: Arduino Uno, two servos, four LDR voltage dividers on a breadboard"> |
-| The build: pan-tilt mount on a 3D-printed enclosure | Wiring, drawn in Tinkercad |
+| <img src="media/model_3d.png" alt="3D model of the tracker: base enclosure, pan servo, tilt servo on a bracket and the panel"> | <img src="media/wiring_tinkercad.jpg" alt="Wiring in Tinkercad: Arduino Uno, two servos, four LDR voltage dividers on a breadboard"> |
+| 3D model of the mount and enclosure (Tinkercad) | Wiring, drawn in Tinkercad |
 
 ## How it works
 
@@ -87,7 +87,7 @@ sim/
   tracker_lib.c       shared-library wrapper around tracker.h
   results.json        simulated results
 schematics/draw.py    draws media/schematic.png (schemdraw)
-media/                photos, demo video, wiring, schematic, plots
+media/                photo, 3D model, demo video, wiring, schematic, plots
 ```
 
 ## Run it

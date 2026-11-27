@@ -1,12 +1,23 @@
-name: tests
+name: checks
 on: [push, pull_request]
 jobs:
-  test:
+  logic-and-simulation:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: make test
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pytest
-      - run: pytest -q
+      - run: pip install -r requirements.txt
+      - run: python sim/simulate.py
+  firmware-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/compile-sketches@v1
+        with:
+          fqbn: arduino:avr:uno
+          sketch-paths: firmware/sunguide
+          libraries: |
+            - name: Servo

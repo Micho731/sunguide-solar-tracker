@@ -11,7 +11,8 @@ A small solar panel that turns to face the brightest light, on two axes. Four li
 **Demo video:** In a dark room, a torch is moved around the tracker and the panel turns to follow it.
 
 
-https://github.com/user-attachments/assets/261048f1-d1f9-4259-afa6-e6020add79c9
+
+https://github.com/user-attachments/assets/511dcada-90a4-4ab4-8f9a-1858916a0514
 
 
 

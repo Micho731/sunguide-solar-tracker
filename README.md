@@ -8,7 +8,12 @@ A small solar panel that turns to face the brightest light, on two axes. Four li
   <img src="media/sunguide_outdoor.jpg" width="75%" alt="SunGuide outdoors: the panel tilted towards the sun, the four-LDR sensor with its cross-shaped shade on top, servos and the 3D-printed base">
 </p>
 
-**Demo video:** [media/demo.mp4](media/demo.mp4) (27 s). In a dark room, a torch is moved around the tracker and the panel turns to follow it.
+**Demo video:** In a dark room, a torch is moved around the tracker and the panel turns to follow it.
+
+
+https://github.com/user-attachments/assets/261048f1-d1f9-4259-afa6-e6020add79c9
+
+
 
 | | |
 | --- | --- |
